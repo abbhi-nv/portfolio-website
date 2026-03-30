@@ -24,3 +24,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+/* 🔥 Premium Gradient Heading */
+.gradient-text {
+  background: linear-gradient(90deg, #60a5fa, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Glow effect */
+  filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.6));
+}
+
+/* Optional stronger glow */
+.gradient-text-strong {
+  background: linear-gradient(90deg, #60a5fa, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  filter: drop-shadow(0 0 30px rgba(139, 92, 246, 0.8));
+}
